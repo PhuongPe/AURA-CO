@@ -1,0 +1,438 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Cửa hàng | Aura & Co</title>
+
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="./css/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="./css/cuahang.css">
+  <link rel="stylesheet" href="./css/footer.css">
+  
+</head>
+
+<body>
+  <header class="border-bottom">
+    <div class="container">
+      <div class="d-flex align-items-center justify-content-between topbar">
+        <div class="d-flex align-items-center gap-3">
+          <div class="logo">
+            <a href="./index.html">
+              <img src="./img cuahang/LOGO.jpg" alt="Aura & Co Logo">
+              <span>AURA & CO</span>
+            </a>
+          </div>
+          <nav class="d-none d-md-block">
+            <a class="me-3 text-decoration-none text-dark" href="./index.html">Trang chủ</a>
+            <a class="me-3 text-decoration-none text-dark" href="./cuahang.html">Cửa hàng</a>
+            <a class="me-3 text-decoration-none text-dark" href="./blog.html">Blog</a>
+            <a class="me-3 text-decoration-none text-dark" href="./aboutus.html">Giới thiệu</a>
+            <a class="me-3 text-decoration-none text-dark" href="./contact.html">Liên hệ</a>
+          </nav>
+        </div>
+        <div class="d-flex gap-2 align-items-center">
+        <button class="btn btn-outline-secondary btn-sm d-md-inline" onclick="location.href='account.html'">
+          <i class="bi bi-person"></i> Tài khoản
+        </button>
+        <button class="btn btn-outline-secondary btn-sm" onclick="location.href='./giohang.html'">
+          <i class="bi bi-cart"></i> Giỏ hàng
+        </button>
+      </div>
+      </div>
+    </div>
+  </header>
+  
+  <nav class="product-menu-bar" id="productMenu">
+    <div class="container">
+       <button class="product-menu-btn" data-filter="all">Tất cả</button>
+      <button class="product-menu-btn" data-filter="vong-tay">Vòng Tay</button>
+      <button class="product-menu-btn" data-filter="vong-co">Vòng Cổ</button>
+      <button class="product-menu-btn" data-filter="kep-toc">Kẹp Tóc</button>
+      <button class="product-menu-btn" data-filter="moc-treo">Móc Treo</button>
+      <button class="product-menu-btn" data-filter="charm">Charm Lẻ</button>
+      <button class="product-menu-btn" data-filter="khuyen-tai">Khuyên Tai</button>
+    </div>
+  </nav>
+
+  <button class="filter-toggle" id="filterToggle"><i class="bi bi-funnel"></i>Bộ lọc</button>
+  <div class="overlay" id="overlay"></div>
+
+  <aside class="sidebar" id="sidebar">
+    <h5>Bộ lọc</h5>
+    
+    <label for="searchBox">Tìm kiếm sản phẩm</label>
+    <input id="searchBox" type="search" placeholder="Nhập tên sản phẩm...">
+    
+    <label for="priceRange">Lọc theo giá (nghìn đồng)</label>
+    <input id="priceRange" type="range" min="0" max="500" step="5" value="500">
+    <div class="price-value"><span id="priceValue">500</span>k</div>
+
+    <h5 class="mt-4">Danh mục sản phẩm</h5>
+    <div class="form-check">
+      <input class="form-check-input category-filter" type="checkbox" value="all" id="cat-all" checked>
+      <label class="form-check-label" for="cat-all">Tất cả</label>
+    </div>
+    <div class="form-check">
+      <input class="form-check-input category-filter" type="checkbox" value="vong-tay" id="cat-vong-tay">
+      <label class="form-check-label" for="cat-vong-tay">Vòng Tay</label>
+    </div>
+    <div class="form-check">
+      <input class="form-check-input category-filter" type="checkbox" value="vong-co" id="cat-vong-co">
+      <label class="form-check-label" for="cat-vong-co">Vòng Cổ</label>
+    </div>
+    <div class="form-check">
+      <input class="form-check-input category-filter" type="checkbox" value="kep-toc" id="cat-kep-toc">
+      <label class="form-check-label" for="cat-kep-toc">Kẹp Tóc</label>
+    </div>
+    <div class="form-check">
+      <input class="form-check-input category-filter" type="checkbox" value="moc-treo" id="cat-moc-treo">
+      <label class="form-check-label" for="cat-moc-treo">Móc Treo</label>
+    </div>
+    <div class="form-check">
+      <input class="form-check-input category-filter" type="checkbox" value="charm" id="cat-charm">
+      <label class="form-check-label" for="cat-charm">Charm Lẻ</label>
+    </div>
+    <div class="form-check">
+      <input class="form-check-input category-filter" type="checkbox" value="khuyen-tai" id="cat-khuyen-tai">
+      <label class="form-check-label" for="cat-khuyen-tai">Khuyên Tai</label>
+    </div>
+  </aside>
+
+ <main class="product-area" id="productArea">
+  <h2 class="page-title">Sản phẩm Aura & Co </h2>
+  
+  <div class="product-grid" id="productGrid">
+
+    <div class="product-card" data-price="75" data-name="Vòng tay Song Song Ánh Sao Pastel" data-category="vong-tay">
+      <img src="./img cuahang/Vòng tay Song Song Ánh Sao Pastel.jpg" alt="Vòng tay Song Song Ánh Sao Pastel">
+      <div class="product-actions">
+          <button class="fav-btn"><i class="bi bi-heart"></i></button>
+          <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Vòng tay Song Song Ánh Sao Pastel</h6>
+      <p class="small">Nhẹ nhàng & trong trẻo</p>
+      <div class="price">75.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-vong-tay-song-song-anh-sao-pastel.html.html'">Mua ngay</button>
+    </div>
+
+    <div class="product-card" data-price="80" data-name="Vòng Tay Hoa Hồng Ngọc Trắng" data-category="vong-tay">
+      <img src="./img cuahang/Vòng Tay Hoa Hồng Ngọc Trắng.jpg" alt="Vòng Tay Hoa Hồng Ngọc Trắng">
+      <div class="product-actions">
+          <button class="fav-btn"><i class="bi bi-heart"></i></button>
+          <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Vòng Tay Hoa Hồng Ngọc Trắng </h6>
+      <p class="small">Tinh khôi & sang trọng</p>
+      <div class="price">80.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-vong-tay-hoa-hong-ngoc-trang.html'">Mua ngay</button>
+    </div>
+
+    <div class="product-card" data-price="70" data-name="Vòng Tay Ánh Sương Pastel" data-category="vong-tay">
+      <img src="./img cuahang/Vòng Tay Ánh Sương Paste.jpg" alt="Vòng Tay Ánh Sương Pastel">
+      <div class="product-actions">
+          <button class="fav-btn"><i class="bi bi-heart"></i></button>
+          <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Vòng Tay Ánh Sương Pastel</h6>
+      <p class="small">Trong trẻo & ngọt ngào</p>
+      <div class="price">70.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-vong-tay-anh-suong-pastel.html'">Mua ngay</button>
+    </div>
+    
+    <div class="product-card" data-price="95" data-name="Vòng Cổ Ngôi Sao Ánh Trăng" data-category="vong-co">
+      <img src="./img cuahang/Vòng Cổ Ngôi Sao Ánh Trăng.jpg" alt="Vòng Cổ Ngôi Sao Ánh Trăng">
+      <div class="product-actions">
+          <button class="fav-btn"><i class="bi bi-heart"></i></button>
+          <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Vòng Cổ Ngôi Sao Ánh Trăng</h6>
+      <p class="small">Dịu dàng & hiện đại</p>
+      <div class="price">95.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-vong-co-ngoi-sao-anh-trang.html'">Mua ngay</button>
+    </div>
+    
+    <div class="product-card" data-price="110" data-name="Vòng Cổ Thiên Thanh Huyền Ảo" data-category="vong-co">
+      <img src="./img cuahang/Vòng Cổ Thiên Thanh Huyền Ảo.jpg" alt="Vòng Cổ Thiên Thanh Huyền Ảo">
+      <div class="product-actions">
+          <button class="fav-btn"><i class="bi bi-heart"></i></button>
+          <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Vòng Cổ Thiên Thanh Huyền Ảo</h6>
+      <p class="small">Mộng mơ & thanh thoát</p>
+      <div class="price">110.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-vong-co-thien-thanh.html'">Mua ngay</button>
+    </div>
+
+    <div class="product-card" data-price="35" data-name="Bộ Charm Mộng Mơ Ánh Kim" data-category="charm">
+      <img src="./img cuahang/Bộ Charm Mộng Mơ Ánh Kim.jpg" alt="Bộ Charm Mộng Mơ Ánh Kim">
+      <div class="product-actions">
+          <button class="fav-btn"><i class="bi bi-heart"></i></button>
+          <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Bộ Charm Mộng Mơ Ánh Kim</h6>
+      <p class="small">Sang trọng & cá tính (Y2K)</p>
+      <div class="price">35.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-charm-mong-mo.html'">Mua ngay</button>
+    </div>
+    
+    <div class="product-card" data-price="45" data-name="Bộ Charm Hồn Biển Cổ" data-category="charm">
+      <img src="./img cuahang/Hồn Biển Cổ.jpg" alt="Bộ Charm Hồn Biển Cổ">
+      <div class="product-actions">
+          <button class="fav-btn"><i class="bi bi-heart"></i></button>
+          <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Bộ Charm Hồn Biển Cổ</h6>
+      <p class="small">Hoàng gia & cổ điển</p>
+      <div class="price">45.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-charm-hon-bien-co.html'">Mua ngay</button>
+    </div>
+
+    <div class="product-card" data-price="50" data-name="Kẹp Tóc Nàng Tiên Cá Hồng" data-category="kep-toc">
+      <img src="./img cuahang/Kẹp Tóc Nàng Tiên Cá Hồng.jpg" alt="Kẹp Tóc Nàng Tiên Cá Hồng">
+      <div class="product-actions">
+          <button class="fav-btn"><i class="bi bi-heart"></i></button>
+          <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Kẹp Tóc Nàng Tiên Cá Hồng</h6>
+      <p class="small">Lãng mạn & ngọt ngào</p>
+      <div class="price">50.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-kep-toc-nang-tien-ca-hong.html'">Mua ngay</button>
+    </div>
+    
+    <div class="product-card" data-price="55" data-name="Vòng tay charm Kitty" data-category="vong-tay">
+      <img src="./img cuahang/Vòng tay charm Kitty.jpg" alt="Vòng tay charm Kitty">
+      <div class="product-actions">
+        <button class="fav-btn"><i class="bi bi-heart"></i></button>
+        <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Vòng tay charm Kitty</h6>
+      <p class="small">Kawaii & dễ thương</p>
+      <div class="price">55.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-vongtaykitty.html'">Mua ngay</button>
+    </div>
+
+    <div class="product-card" data-price="100" data-name="Vòng cổ charm hoa ngọc trai" data-category="vong-co">
+      <img src="./img cuahang/Vòng cổ charm hoa màu ngọc trai.jpg" alt="Vòng cổ charm hoa ngọc trai">
+      <div class="product-actions">
+        <button class="fav-btn"><i class="bi bi-heart"></i></button>
+        <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Vòng cổ charm hoa ngọc trai</h6>
+      <p class="small">Tinh tế & sang trọng</p>
+      <div class="price">100.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-vong-co-hoa-ngoc-trai.html'">Mua ngay</button>
+    </div>
+
+    <div class="product-card" data-price="50" data-name="Kẹp tóc vỏ sò" data-category="kep-toc">
+      <img src="./img cuahang/Kẹp vỏ sò.jpg" alt="Kẹp tóc vỏ sò">
+      <div class="product-actions">
+        <button class="fav-btn"><i class="bi bi-heart"></i></button>
+        <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Kẹp tóc vỏ sò</h6>
+      <p class="small">Phong cách biển</p>
+      <div class="price">50.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-kep-toc-vo-so.html'">Mua ngay</button>
+    </div>
+
+    <div class="product-card" data-price="20" data-name="Charm vỏ sò biển" data-category="charm">
+      <img src="./img cuahang/Charm vỏ sò.jpg" alt="Charm vỏ sò biển">
+      <div class="product-actions">
+        <button class="fav-btn"><i class="bi bi-heart"></i></button>
+        <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Charm vỏ sò biển</h6>
+      <p class="small">Phụ kiện dễ phối</p>
+      <div class="price">20.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-charm-vo-so-bien.html'">Mua ngay</button>
+    </div>
+
+    <div class="product-card" data-price="10" data-name="Hạt charm nhiều màu" data-category="charm">
+      <img src="./img cuahang/Hạt charm.jpg" alt="Hạt charm nhiều màu">
+      <div class="product-actions">
+        <button class="fav-btn"><i class="bi bi-heart"></i></button>
+        <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Hạt charm nhiều màu</h6>
+      <p class="small">Tùy chọn sáng tạo</p>
+      <div class="price">10.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-hat-charm-nhieu-mau.html'">Mua ngay</button>
+    </div>
+
+    <div class="product-card" data-price="100" data-name="Vòng cổ vũ trụ" data-category="vong-co">
+      <img src="./img cuahang/Vòng cổ vũ trụ.jpg" alt="Vòng cổ vũ trụ">
+      <div class="product-actions">
+        <button class="fav-btn"><i class="bi bi-heart"></i></button>
+        <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Vòng cổ vũ trụ</h6>
+      <p class="small">New collection</p>
+      <div class="price">100.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-vong-co-vu-tru.html'">Mua ngay</button>
+    </div>
+
+    <div class="product-card" data-price="120" data-name="Vòng Tay Hoa Ngọc Xanh" data-category="vong-tay">
+      <img src="./img cuahang/Vòng Tay Hoa Ngọc Xanh.jpg" alt="Vòng tay ngọc trai">
+      <div class="product-actions">
+        <button class="fav-btn"><i class="bi bi-heart"></i></button>
+        <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Vòng Tay Hoa Ngọc Xanh</h6>
+      <p class="small">Thanh lịch & sang trọng</p>
+      <div class="price">120.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-vong-tay-hoa-ngoc-xanh.html'">Mua ngay</button>
+    </div>
+
+    <div class="product-card" data-price="100" data-name="Khuyên tai hoa" data-category="khuyen-tai">
+      <img src="./img cuahang/Khuyên tai hoa.jpg" alt="Khuyên tai hoa">
+      <div class="product-actions">
+        <button class="fav-btn"><i class="bi bi-heart"></i></button>
+        <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Khuyên tai hoa</h6>
+      <p class="small">Tươi tắn & nữ tính</p>
+      <div class="price">100.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-khuyen-tai-hoa.html'">Mua ngay</button>
+    </div>
+
+    <div class="product-card" data-price="20" data-name="Phụ kiện móc treo" data-category="moc-treo">
+      <img src="./img cuahang/Phụ kiện móc treo dễ thương.jpg" alt="Phụ kiện móc treo">
+      <div class="product-actions">
+        <button class="fav-btn"><i class="bi bi-heart"></i></button>
+        <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Phụ kiện móc treo</h6>
+      <p class="small">Sáng tạo & độc đáo</p>
+      <div class="price">20.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-phu-kien-moc-treo.html'">Mua ngay</button>
+    </div>
+
+    <div class="product-card" data-price="120" data-name="Vòng Cổ Nàng Tiên Cá" data-category="vong-co">
+      <img src="./img cuahang/Vòng Cổ Nàng Tiên Cá.jpg" alt="Vòng Cổ Nàng Tiên Cá">
+      <div class="product-actions">
+        <button class="fav-btn"><i class="bi bi-heart"></i></button>
+        <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Vòng Cổ Nàng Tiên Cá</h6>
+      <p class="small">Phong cách biển cả & Boho</p>
+      <div class="price">120.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-vong-co-nang-tien-ca.html'">Mua ngay</button>
+    </div>
+
+    <div class="product-card" data-price="130" data-name="Vòng Cổ Thanh Âm Đại Dương" data-category="vong-co">
+      <img src="./img cuahang/Vòng cổ âm thanh đại dương.jpg" alt="Vòng Cổ Thanh Âm Đại Dương">
+      <div class="product-actions">
+        <button class="fav-btn"><i class="bi bi-heart"></i></button>
+        <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Vòng Cổ Thanh Âm Đại Dương</h6>
+      <p class="small">Dịu mát & tinh khôi</p>
+      <div class="price">130.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-vong-co-thanh-am-dai-duong.html'">Mua ngay</button>
+    </div>
+
+    <div class="product-card" data-price="60" data-name="Móc Treo Điện Thoại Tinh Linh Ánh Kim" data-category="moc-treo">
+      <img src="./img cuahang/Móc Treo Điện Thoại Tinh Linh Ánh Kim.jpg"
+        alt="Móc Treo Điện Thoại Tinh Linh Ánh Kim">
+      <div class="product-actions">
+        <button class="fav-btn"><i class="bi bi-heart"></i></button>
+        <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Móc Treo Điện Thoại Tinh Linh Ánh Kim</h6>
+      <p class="small">Lấp lánh & dễ thương</p>
+      <div class="price">60.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-moc-treo-tinh-linh.html'">Mua ngay</button>
+    </div>
+
+    <div class="product-card" data-price="50" data-name="Móc Treo Điện Thoại Mây Ngủ" data-category="moc-treo">
+      <img src="./img cuahang/Móc Treo Điện Thoại Mây Ngủ.jpg" alt="Móc Treo Điện Thoại Mây Ngủ">
+      <div class="product-actions">
+        <button class="fav-btn"><i class="bi bi-heart"></i></button>
+        <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Móc Treo Điện Thoại Mây Ngủ</h6>
+      <p class="small">Kawaii & thanh thoát</p>
+      <div class="price">50.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-moc-treo-dien-thoai-may-ngu.html'">Mua ngay</button>
+    </div>
+
+    <div class="product-card" data-price="80" data-name="Kẹp Tóc Ngôi Sao Băng" data-category="kep-toc">
+      <img src="./img cuahang/Kẹp Tóc Ngôi Sao Băng.jpg" alt="Kẹp Tóc Ngôi Sao Băng">
+      <div class="product-actions">
+        <button class="fav-btn"><i class="bi bi-heart"></i></button>
+        <button class="cart-btn"><i class="bi bi-cart"></i></button>
+      </div>
+      <h6>Kẹp Tóc Ngôi Sao Băng</h6>
+      <p class="small">Ngọt ngào & mơ màng</p>
+      <div class="price">80.000 đ</div>
+      <button class="btn-buy" onclick="location.href='./sp-kep-toc-ngoi-sao-bang.html'">Mua ngay</button>
+    </div>
+
+  </div>
+</main>
+
+  <div class="position-fixed bottom-0 end-0 p-3" style="z-index:2000">
+    <div id="cartToast" class="toast align-items-center text-white bg-pink border-0" role="alert">
+      <div class="d-flex">
+        <div class="toast-body"><i class="bi bi-cart-check"></i> Đã thêm sản phẩm vào giỏ hàng!</div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-light text-dark pt-5 pb-3 border-top">
+    <div class="container">
+      <div class="row gy-4">
+
+        <div class="col-lg-4 col-md-6 order-lg-1 order-1">
+          <h5 class="fw-bold mb-3 text-pink">Liên hệ với chúng tôi</h5>
+          <div class="d-flex gap-3 fs-4 mb-3">
+            <a href="https://www.facebook.com/share/19ryC4KNjv/?mibextid=wwXIfr" class="text-decoration-none text-primary"><i class="bi bi-facebook"></i></a>
+            <a href="https://www.instagram.com/auracohandmadebyus/?igsh=MTU0b25uOWF3cWZrMQ%3D%3D&utm_source=qr" class="text-decoration-none text-danger"><i class="bi bi-instagram"></i></a>
+            <a href="https://www.tiktok.com/@auracohandmadebyus?_r=1&_t=ZS-915qYqTtnHO" class="text-decoration-none text-danger"><i class="bi bi-tiktok"></i></a> 
+          </div>
+          <p class="mb-1"><strong>Điện thoại:</strong> +84 931 331 937</p>
+          <p class="mb-1"><strong>Email:</strong> nghuynhtram1604@gmail.com</p>
+          <p><strong>Giờ hoạt động:</strong> 10:00 - 17:00</p>
+          <p class="small text-muted">Theo dõi chúng tôi để cập nhật ưu đãi và sản phẩm mới nhất 💖</p>
+        </div>
+
+        <!-- Bài viết nổi bật -->
+        <div class="col-lg-4 col-md-12 order-lg-2 order-3">
+          <h5 class="fw-bold mb-3 text-pink">Bài viết mới nhất</h5>
+          <ul class="list-unstyled">
+            <li class="mb-2"><a href="./xemthem5.html" class="text-decoration-none text-dark hover-pink">BLOG 5. Trang
+                sức handmade mang đậm chất riêng: Câu chuyện phong cách của bạn</a></li>
+            <li class="mb-2"><a href="./xemthem4.html" class="text-decoration-none text-dark hover-pink">BLOG 4. Giải
+                tỏa nỗi lo khi mua trang sức handmade – chế độ bảo hành ở Aura & Co</a></li>
+            <li class="mb-2"><a href="./bog.html" class="text-decoration-none text-dark hover-pink">Tất cả bài viết
+                →</a></li>
+            <li class="mb-2"><a href="./aboutus.html" class="text-decoration-none text-dark hover-pink">Về chúng tôi</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- Bản đồ -->
+        <div class="col-lg-4 col-md-6 order-lg-3 order-2">
+          <h5 class="fw-bold mb-3 text-pink">Địa chỉ của chúng tôi</h5>
+          <div class="ratio ratio-4x3 rounded shadow-sm overflow-hidden mb-3">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3919.0573416097695!2d106.62625410984316!3d10.806920289299246!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31752be27ea41e05%3A0xfa77697a39f13ab0!2zMTQwIEzDqiBUcuG7jW5nIFThuqVuLCBUw6J5IFRo4bqhbmgsIFTDom4gUGjDuiwgVGjDoG5oIHBo4buRIEjhu5MgQ2jDrSBNaW5oIDcwMDAwMCwgVmnhu4d0IE5hbQ!5e0!3m2!1svi!2s!4v1762159725341!5m2!1svi!2s"
+              style="border:0;" allowfullscreen="" loading="lazy">
+            </iframe>
+          </div>
+        </div>
+      </div>
+
+      <hr class="my-4">
+      <div class="text-center small">
+        <p class="mb-0">© 2025 Aura & Co Handmade. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+  <script src="./js/bootstrap.bundle.min.js"></script>
+    <script src="./js/cuahang.js"></script>
+</body>
+</html>

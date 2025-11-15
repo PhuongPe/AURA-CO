@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="vi">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Giỏ hàng | Aura & Co</title>
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="./css/font/bootstrap-icons.css">
+  <link rel="stylesheet" href="./css/cuahang.css">
+  <link rel="stylesheet" href="./css/footer.css">
+  <link rel="stylesheet" href="./css/giohang.css">
+  
+</head>
+
+<body>
+
+  <header>
+    <div class="container d-flex align-items-center justify-content-between py-3">
+      <div class="d-flex align-items-center gap-3">
+        <a href="index.html">
+            <img src="img cuahang/LOGO.jpg" alt="Aura & Co" style="height:50px;border-radius:50%">
+        </a>
+        <h5 class="m-0 fw-bold" style="color:black;">AURA & CO</h5>
+      </div>
+      <nav class="d-none d-md-flex gap-3 align-items-center">
+        <a class="nav-link" href="./index.html">Trang chủ</a>
+        <a class="nav-link" href="./cuahang.html">Cửa hàng</a>
+        <a class="nav-link" href="./blog.html">Blog</a>
+        <a class="nav-link" href="./aboutus.html">Giới thiệu</a>
+        <a class="nav-link" href="./contact.html">Liên hệ</a>
+      </nav>
+      <div class="d-flex gap-2 align-items-center">
+        <button class="btn btn-outline-secondary btn-sm d-none d-md-inline" onclick="location.href='account.html'">
+          <i class="bi bi-person"></i> Tài khoản
+        </button>
+        <button class="btn btn-outline-secondary btn-sm active" onclick="location.href='giohang.html'">
+          <i class="bi bi-cart"></i> Giỏ hàng
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main class="cart-section">
+    <div class="container">
+      <h2 class="mb-4 fw-bold">Giỏ Hàng Của Bạn</h2>
+      
+      <div class="row g-4" id="cartContentRow"> <div class="col-lg-8" id="cartColumn">
+          
+          <div class="card mb-4" id="customerInfoCard"> <div class="card-body">
+              <h4>Thông tin người nhận</h4>
+              <form id="checkoutForm">
+                <div class="mb-3">
+                  <label for="checkoutName" class="form-label">Họ và tên *</label>
+                  <input type="text" class="form-control" id="checkoutName" required>
+                </div>
+                <div class="mb-3">
+                  <label for="checkoutPhone" class="form-label">Số điện thoại *</label>
+                  <input type="tel" class="form-control" id="checkoutPhone" required>
+                </div>
+                <div class="mb-3">
+                  <label for="checkoutAddress" class="form-label">Địa chỉ nhận hàng *</label>
+                  <textarea class="form-control" id="checkoutAddress" rows="3" required></textarea>
+                </div>
+              </form>
+            </div>
+          </div>
+
+          <h4 class="mb-3" id="cartListHeader">Các sản phẩm trong giỏ</h4> <div id="cartListContainer">
+            </div>
+
+        </div>
+
+        <div class="col-lg-4 checkout-col" id="checkoutColumn">
+          
+          <div class="card mb-4">
+            <div class="card-body">
+              <h4>Phương thức thanh toán</h4>
+              <div class="accordion" id="paymentAccordion">
+                
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="headingCod">
+                    <button class="accordion-button" type="button" data-bs-toggle="collapse" data-bs-target="#collapseCod" aria-expanded="true">
+                      <input class="form-check-input" type="radio" name="paymentMethod" value="cod" id="radioCod" checked>
+                      <label class="form-check-label ms-2" for="radioCod">Thanh toán khi nhận hàng (COD)</label>
+                    </button>
+                  </h2>
+                  <div id="collapseCod" class="accordion-collapse collapse show" data-bs-parent="#paymentAccordion">
+                    <div class="accordion-body">
+                      Bạn sẽ thanh toán bằng tiền mặt cho nhân viên giao hàng khi nhận được sản phẩm.
+                    </div>
+                  </div>
+                </div>
+
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="headingMomo">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseMomo">
+                      <input class="form-check-input" type="radio" name="paymentMethod" value="momo" id="radioMomo">
+                      <label class="form-check-label ms-2" for="radioMomo">Ví điện tử Momo</label>
+                    </button>
+                  </h2>
+                  <div id="collapseMomo" class="accordion-collapse collapse" data-bs-parent="#paymentAccordion">
+                    <div class="accordion-body">
+                      Chúng tôi sẽ gửi mã QR thanh toán đến SĐT của bạn sau khi bạn xác nhận đơn hàng.
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="accordion-item">
+                  <h2 class="accordion-header" id="headingBank">
+                    <button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#collapseBank">
+                      <input class="form-check-input" type="radio" name="paymentMethod" value="bank" id="radioBank">
+                      <label class="form-check-label ms-2" for="radioBank">Chuyển khoản Ngân hàng</label>
+                    </button>
+                  </h2>
+                  <div id="collapseBank" class="accordion-collapse collapse" data-bs-parent="#paymentAccordion">
+                    <div class="accordion-body">
+                      <strong>Ngân hàng:</strong> Vietcombank<br>
+                      <strong>STK:</strong> 123456789<br>
+                      <strong>Chủ TK:</strong> AURA & CO<br>
+                      <strong>Nội dung:</strong> SĐT đặt hàng
+                    </div>
+                  </div>
+                </div>
+                
+              </div>
+            </div>
+          </div>
+
+          <div class="card sticky-top" style="top: 100px;">
+            <div class="card-body">
+              <h4>Tóm tắt đơn hàng</h4>
+              <div class="summary-row">
+                <span id="subtotalLabel">Tạm tính (0 sản phẩm)</span>
+                <strong id="subtotalPrice">0 đ</strong>
+              </div>
+              <div class="summary-row">
+                <span>Phí vận chuyển</span>
+                <strong id="shippingFee">0 đ</strong>
+              </div>
+              <div class="summary-row total">
+                <span>Tổng cộng</span>
+                <strong id="totalPrice">0 đ</strong>
+              </div>
+              <button class="btn btn-checkout" id="btnCheckout">Tiến Hành Thanh Toán</button>
+              <div class="text-center mt-3">
+                <a href="CuaHang.html" class="text-decoration-none">&leftarrow; Tiếp tục mua sắm</a>
+              </div>
+            </div>
+          </div>
+
+        </div> </div> <div class="row cart-empty-container" id="cartEmptyContainer">
+        <div class="col-12">
+          <div class="cart-empty" id="cartEmpty">
+            <i class="bi bi-cart-x"></i>
+            <h3>Giỏ hàng của bạn đang trống</h3>
+            <p>Hãy thêm sản phẩm vào giỏ hàng nhé!</p>
+            <a href="CuaHang.html" class="btn">Tiếp tục mua sắm</a>
+          </div> 
+        </div>
+      </div>
+
+    </div>
+  </main>
+  
+  <div class="position-fixed bottom-0 end-0 p-3" style="z-index:2000">
+    <div id="paymentToast" class="toast align-items-center text-white bg-success border-0" role="alert">
+      <div class="d-flex">
+        <div class="toast-body">
+          🎉 Đặt hàng thành công! Cảm ơn bạn.
+        </div>
+        <button type="button" class="btn-close btn-close-white me-2 m-auto" data-bs-dismiss="toast"></button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="bg-light text-dark pt-5 pb-3 border-top">
+    <div class="container">
+      <hr class="my-4">
+      <div class="text-center small">
+        <p class="mb-0">© 2025 Aura & Co Handmade. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/giohang.js"></script>
+  
+</body>
+</html>

@@ -1,0 +1,161 @@
+    .product-detail-section {
+        padding: 3rem 0;
+    }
+
+    .product-image-main {
+        width: 500px;
+        border-radius: 15px;
+        box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+        object-fit: cover;
+    }
+
+    .product-info h2 {
+        font-weight: 700;
+        color: #333;
+    }
+
+    .product-info .price-large {
+        font-size: 2.25rem;
+        font-weight: 600;
+        color: #e83e8c;
+        margin-bottom: 1rem;
+    }
+
+    .product-info .short-description {
+        font-size: 1.1rem;
+        color: #555;
+        margin-bottom: 1.5rem;
+    }
+
+    .quantity-selector {
+        display: flex;
+        align-items: center;
+        margin-bottom: 1.5rem;
+    }
+
+    .quantity-selector label {
+        margin-right: 1rem;
+        font-weight: 500;
+    }
+
+    .quantity-selector .input-group {
+        width: 130px;
+    }
+
+    .quantity-selector .btn-qty {
+        background-color: #f0f0f0;
+        border: 1px solid #ccc;
+        font-weight: bold;
+    }
+
+    .quantity-selector .form-control {
+        text-align: center;
+        font-weight: 500;
+    }
+
+    .cta-buttons .btn {
+        padding: 0.75rem 1.5rem;
+        font-weight: 600;
+        font-size: 1rem;
+        border-radius: 8px;
+    }
+
+    .cta-buttons .btn-add-to-cart {
+        background-color: #fff;
+        border: 2px solid #e83e8c;
+        color: #e83e8c;
+    }
+
+    .cta-buttons .btn-add-to-cart:hover {
+        background-color: #e83e8c;
+        color: #fff;
+    }
+
+    .cta-buttons .btn-buy-now {
+        background-color: #333;
+        color: #fff;
+        border: 2px solid #333;
+    }
+
+    .cta-buttons .btn-buy-now:hover {
+        background-color: #555;
+        border-color: #555;
+    }
+
+    /* Mô tả chi tiết */
+    .product-description-tabs {
+        margin-top: 3rem;
+        padding-top: 2rem;
+        border-top: 1px solid #eee;
+    }
+
+    .product-description-tabs .nav-link {
+        font-weight: 500;
+        color: #555;
+    }
+
+    .product-description-tabs .nav-link.active {
+        color: #e83e8c;
+        border-color: #e83e8c #e83e8c #fff;
+    }
+
+    .product-description-tabs .tab-pane {
+        padding: 1.5rem;
+        line-height: 1.7;
+    }
+
+    /* CSS CHO FORM ĐÁNH GIÁ */
+    #reviews-pane h5 {
+        font-weight: 600;
+        margin-bottom: 1rem;
+    }
+
+    #reviewForm {
+        max-width: 600px;
+        margin-top: 1.5rem;
+        padding: 1.5rem;
+        background-color: #f9f9f9;
+        border-radius: 8px;
+    }
+
+    #reviewForm .form-label {
+        font-weight: 500;
+    }
+
+    #reviewForm .btn {
+        background-color: #333;
+        color: #fff;
+        border: none;
+        font-weight: 500;
+    }
+
+    #reviewForm .btn:hover {
+        background-color: #555;
+    }
+
+    .related-products {
+        padding: 3rem 0;
+        background-color: #f9f9f9;
+    }
+
+    .related-products h2 {
+        text-align: center;
+        font-weight: 700;
+        margin-bottom: 2rem;
+    }
+
+    .related-products .product-grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+        gap: 1.5rem;
+    }
+
+    .related-products .product-card {
+        display: flex;
+        flex-direction: column;
+        height: 100%;
+    }
+
+    .related-products .product-card .btn-buy {
+        margin-top: auto;
+    }

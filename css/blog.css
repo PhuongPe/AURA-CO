@@ -1,0 +1,211 @@
+body {
+  font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  color: #222
+}
+.logo a {
+  display: flex;              
+  align-items: center;        
+  text-decoration: none;    
+  color:#0b0b0b;         
+  font-size: 1.8rem;          
+  font-weight: 700;            
+  letter-spacing: 1px;         
+}
+
+.logo img {
+  width: 80px;               
+  height: auto;
+  margin-right: 12px;        
+  border-radius: 10px;         
+}
+.navbar {
+    padding: 1rem 2rem;
+}
+
+.navbar-brand img {
+    height: 40px;
+    margin-right: 10px;
+}
+
+.blog-title {
+    text-align: center;
+    font-weight: 700;
+    margin-top: 3rem;
+}
+
+.section-title {
+    text-align: center;
+    color: #e08585;
+    font-weight: 600;
+}
+
+.blog-card {
+    margin-bottom: 2rem;
+}
+
+.blog-card img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.blog-card h5 {
+    font-weight: bold;
+    margin-top: 1rem;
+}
+
+.blog-card p {
+    color: #666;
+    font-size: 0.95rem;
+}
+
+.blog-card a {
+    color: #e08585;
+    text-decoration: none;
+}
+
+.blog-card a:hover {
+    text-decoration: underline;
+}
+#phonering-alo-phoneIcon {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 999999;
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+}
+
+.phonering-alo-ph-circle {
+  width: 100px;
+  height: 100px;
+  top: 0;
+  left: 0;
+  position: absolute;
+  background-color: transparent;
+  border: 2px solid #ff8cbe;
+  border-radius: 50%;
+  animation: phonering-alo-circle-anim 1.2s infinite ease-in-out;
+  opacity: 0.5;
+}
+
+
+.phonering-alo-ph-circle-fill {
+  width: 70px;
+  height: 70px;
+  top: 15px;
+  left: 15px;
+  position: absolute;
+  background-color: rgba(255, 9, 115, 0.4);
+  border-radius: 50%;
+  animation: phonering-alo-circle-fill-anim 1.5s infinite ease-in-out;
+  opacity: 0.7;
+}
+
+
+.phonering-alo-ph-img-circle {
+  background-color: #ff8cbe;
+  width: 50px;
+  height: 50px;
+  top: 25px;
+  left: 25px;
+  position: absolute;
+  border-radius: 50%;
+  text-align: center;
+  animation: phonering-alo-circle-img-anim 1s infinite ease-in-out;
+}
+
+.phonering-alo-ph-img-circle a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: url('https://cdn-icons-png.flaticon.com/512/597/597177.png') no-repeat center;
+  background-size: 60%;
+}
+
+@keyframes phonering-alo-circle-anim {
+  0% {transform: scale(0.7); opacity: 0.6;}
+  100% {transform: scale(1.2); opacity: 0;}
+}
+
+@keyframes phonering-alo-circle-fill-anim {
+  0% {transform: scale(0.7); opacity: 0.6;}
+  50% {transform: scale(1); opacity: 0.4;}
+  100% {transform: scale(0.7); opacity: 0.6;}
+}
+
+@keyframes phonering-alo-circle-img-anim {
+  0% {transform: rotate(0deg);}
+  10% {transform: rotate(-25deg);}
+  20% {transform: rotate(25deg);}
+  30% {transform: rotate(-25deg);}
+  40% {transform: rotate(25deg);}
+  50% {transform: rotate(0deg);}
+  100% {transform: rotate(0deg);}
+}
+
+.number {
+  position: absolute;
+  right: 110px;
+  bottom: 35px;
+  background-color: #ff8cbe;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: bold;
+  display: none;
+  white-space: nowrap;
+}
+/*Contact bar*/
+.contact-bar {
+  position: fixed;
+  top: 50%;
+  left: 15px;
+  transform: translateY(-50%);
+  background: linear-gradient(180deg, #ff94da, #ff468a);
+  padding: 10px 6px;
+  border-radius: 25px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-shadow: 0 0 10px rgba(0,0,0,0.15);
+  z-index: 9999;
+}
+.contact-bar .icon {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  margin: 6px 0;
+  background: #ffffff7a;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.15);
+}
+
+.contact-bar .icon img {
+  width: 22px;
+  height: 22px;
+}
+
+.contact-bar .icon:hover {
+  transform: scale(1.2);
+  box-shadow: 0 0 8px rgba(0,0,0,0.3);
+}
+.icon.phone {
+  animation: phone-ring 1.5s infinite ease-in-out;
+}
+
+@keyframes phone-ring {
+  0% { transform: rotate(0deg); }
+  10% { transform: rotate(-15deg); }
+  20% { transform: rotate(15deg); }
+  30% { transform: rotate(-15deg); }
+  40% { transform: rotate(15deg); }
+  50% { transform: rotate(0deg); }
+  100% { transform: rotate(0deg); }
+}

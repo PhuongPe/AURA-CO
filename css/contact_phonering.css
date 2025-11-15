@@ -1,0 +1,185 @@
+/*PHONE RING */
+#phonering-alo-phoneIcon {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  z-index: 999999;
+  width: 100px;
+  height: 100px;
+  cursor: pointer;
+}
+
+.phonering-alo-ph-circle {
+  width: 100px;
+  height: 100px;
+  top: 0;
+  left: 0;
+  position: absolute;
+  background-color: transparent;
+  border: 2px solid #ff8cbe;
+  border-radius: 50%;
+  animation: phonering-alo-circle-anim 1.2s infinite ease-in-out;
+  opacity: 0.5;
+}
+
+
+.phonering-alo-ph-circle-fill {
+  width: 70px;
+  height: 70px;
+  top: 15px;
+  left: 15px;
+  position: absolute;
+  background-color: rgba(255, 9, 115, 0.4);
+  border-radius: 50%;
+  animation: phonering-alo-circle-fill-anim 1.5s infinite ease-in-out;
+  opacity: 0.7;
+}
+
+
+.phonering-alo-ph-img-circle {
+  background-color: #ff8cbe;
+  width: 50px;
+  height: 50px;
+  top: 25px;
+  left: 25px;
+  position: absolute;
+  border-radius: 50%;
+  text-align: center;
+  animation: phonering-alo-circle-img-anim 1s infinite ease-in-out;
+}
+
+.phonering-alo-ph-img-circle a {
+  display: block;
+  width: 100%;
+  height: 100%;
+  background: url('https://cdn-icons-png.flaticon.com/512/597/597177.png') no-repeat center;
+  background-size: 60%;
+}
+
+@keyframes phonering-alo-circle-anim {
+  0% {transform: scale(0.7); opacity: 0.6;}
+  100% {transform: scale(1.2); opacity: 0;}
+}
+
+@keyframes phonering-alo-circle-fill-anim {
+  0% {transform: scale(0.7); opacity: 0.6;}
+  50% {transform: scale(1); opacity: 0.4;}
+  100% {transform: scale(0.7); opacity: 0.6;}
+}
+
+@keyframes phonering-alo-circle-img-anim {
+  0% {transform: rotate(0deg);}
+  10% {transform: rotate(-25deg);}
+  20% {transform: rotate(25deg);}
+  30% {transform: rotate(-25deg);}
+  40% {transform: rotate(25deg);}
+  50% {transform: rotate(0deg);}
+  100% {transform: rotate(0deg);}
+}
+
+.number {
+  position: absolute;
+  right: 110px;
+  bottom: 35px;
+  background-color: #ff8cbe;
+  color: white;
+  padding: 8px 12px;
+  border-radius: 30px;
+  font-size: 14px;
+  font-weight: bold;
+  display: none;
+  white-space: nowrap;
+}
+/*Contact bar*/
+.contact-floating {
+  position: fixed;
+  bottom: 150px;        
+  right: 25px;          
+  z-index: 999;
+}
+
+.contact-floating .main-btn {
+  width: 55px;
+  height: 55px;
+  border-radius: 50%;
+  background-color: #ff6699;
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 26px;
+  cursor: pointer;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.25);
+  transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+.contact-floating .main-btn:hover {
+  transform: scale(1.1);
+  background-color: #ff85ad;
+}
+
+/* Nhóm icon  */
+.contact-floating .contact-options {
+  position: absolute;
+  bottom: 65px;
+  right: 8px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(20px);
+  transition: all 0.4s ease;
+}
+
+.contact-floating.active .contact-options {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.contact-floating .contact-item {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background-color: #fff;
+  color: #ff6699;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 20px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.15);
+  transition: all 0.3s ease;
+  text-decoration: none;
+}
+
+.contact-floating .contact-item:hover {
+  background-color: #ff6699;
+  color: #fff;
+}
+/* Hiện số điện thoại khi hover */
+#phonering-alo-phoneIcon:hover .number {
+  display: block;
+  animation: fadeInRight 0.3s ease forwards;
+}
+
+#phonering-alo-phoneIcon .number a{
+  transition: opacity 0.3s ease, transform 0.3s ease;
+   color: #61012b;
+}
+
+#phonering-alo-phoneIcon:not(:hover) .number {
+  opacity: 0;
+  transform: translateX(10px);
+}
+
+@keyframes fadeInRight {
+  from {
+    opacity: 0;
+    transform: translateX(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}

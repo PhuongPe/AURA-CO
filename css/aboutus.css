@@ -1,0 +1,137 @@
+
+        :root {
+            --pink: #e57f7b;
+            --light-pink: #fdeef0;
+            --dark: #222
+        }
+
+        body {
+            font-family: 'Helvetica Neue', Arial, sans-serif;
+            color: var(--dark);
+            background-image: url("img cuahang/Home.jpg");
+            background-size: cover;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            background-position: center;
+        }
+
+        .topbar {
+            padding: 18px 24px
+        }
+
+        .logo {
+            font-weight: 800;
+            font-size: 34px;
+            letter-spacing: 1px
+        }
+.logo a {
+  display: flex;              
+  align-items: center;        
+  text-decoration: none;    
+  color:#0b0b0b;         
+  font-size: 1.8rem;          
+  font-weight: 700;            
+  letter-spacing: 1px;         
+}
+
+/* Ảnh logo */
+.logo img {
+  width: 80px;               
+  height: auto;
+  margin-right: 12px;        
+  border-radius: 10px;         
+}
+  .hero {
+  background-size: cover;
+  background-position: center;
+  color: #fff;
+  padding: 100px 0;
+  position: relative
+}
+
+.hero::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.35), rgba(0, 0, 0, 0.35))
+}
+
+.hero .container {
+  position: relative;
+  z-index: 2
+}
+
+.hero h1 {
+  font-size: 40px;
+  font-weight: 700
+}
+
+.hero p.lead {
+  max-width: 720px
+}
+
+        .btn-shop {
+            background: linear-gradient(180deg, var(--pink), #d86a67);
+            color: #fff;
+            border: none;
+            padding: 12px 36px;
+            border-radius: 40px;
+            box-shadow: 0 20px 40px rgba(229, 127, 123, 0.12)
+        }
+
+        /* wave separator */
+        .wave {
+            display: block;
+            line-height: 0
+        }
+
+        .materials {
+            padding: 60px 0;
+            background: linear-gradient(180deg, #f3fbfb, #f9efef)
+        }
+
+        .materials h2 {
+            font-size: 34px;
+            text-align: center;
+            margin-bottom: 8px
+        }
+
+        .materials p.desc {
+            max-width: 900px;
+            margin: 0 auto 28px;
+            color: #555;
+            text-align: center
+        }
+
+        .card-img-left {
+            object-fit: cover;
+            height: 280px;
+            width: 100%
+        }
+
+        .content-block {
+            padding: 42px 0
+        }
+
+        .footer {
+            background: var(--light-pink);
+            padding: 50px 0;
+            color: #6b6b6b
+        }
+
+        .copyright {
+            background: #111;
+            color: #fff;
+            padding: 12px 0;
+            text-align: center
+        }
+
+        @media(min-width:992px) {
+            .hero h1 {
+                font-size: 48px
+            }
+
+            .hero p.lead {
+                font-size: 18px
+            }
+        }
